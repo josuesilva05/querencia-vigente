@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-4 z-20 w-fit">
+  <div class="flex items-center gap-3">
+    <!-- Advanced Search Input -->
+    <div class="w-80 relative group">
+      <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400 group-focus-within:text-green-600 transition-colors">
+        <fa-icon [icon]="faMagnifyingGlass" class="text-xs"></fa-icon>
+      </span>
+      <input 
+        type="text" 
+        placeholder="Busca Avançada" 
+        class="w-full pl-10 pr-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm focus:ring-2 focus:ring-green-500 shadow-sm outline-none transition-all placeholder:text-gray-400">
+    </div>
+
+    <!-- Search Button -->
+    <button class="bg-white hover:bg-gray-50 text-gray-700 font-bold py-2.5 px-6 rounded-xl border border-gray-200 flex items-center gap-2 transition-all active:scale-95 shadow-sm">
+      <fa-icon [icon]="faMagnifyingGlass" class="text-xs"></fa-icon>
+      <span class="text-sm">Buscar</span>
+    </button>
+  </div>
+
+  <!-- Observation Box -->
+  <div class="max-w-md bg-white border border-gray-100 p-3 rounded-xl shadow-lg animate-slide-in-top">
+    <div class="flex gap-3">
+      <div class="shrink-0 w-1 bg-green-500 rounded-full"></div>
+      <div class="flex flex-col gap-1">
+        <span class="text-[10px] font-bold text-green-600 uppercase tracking-wider">Observação:</span>
+        <p class="text-[11px] text-gray-600 leading-relaxed font-medium">
+          Selecione o tipo de busca entre cadastros, imóveis ou proprietários cadastros no SIMCAR
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
